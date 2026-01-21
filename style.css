@@ -1,0 +1,118 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body, .wrapper {
+  min-height: 100vh;
+}
+body {
+  margin: 0;
+  padding: 0;
+  /*Browsers often add margin: 8px; to the body by default. Remove it by adding this to your CSS: */
+}
+.main-div {
+  max-width: 1290px;  /* or the same as your header */
+  width: 100%;
+  margin: 0 auto;
+}
+
+
+
+
+
+/* Header */
+
+header {
+height: 69px;
+background-color: black;
+display: flex;
+justify-content: space-between;
+border-bottom: 1px solid seashell;
+position: fixed;
+top: 0;
+z-index: 1;
+max-width: 1290px;
+width: 100%;
+margin: 0;
+}
+
+.header-image{
+  height: 50px;
+  margin-left: 10px;
+  margin-top: 10px;
+}
+
+h3{
+  color: white;
+  margin-left: 20px;
+  flex-shrink: 3;
+  flex-grow: 1;
+  text-decoration: underline;
+  font-family: Helvetica;
+}
+nav{
+  display: flex;
+  
+}
+
+.location{
+margin-left: 20px; 
+margin-right: 15px; 
+}
+
+/* Main - background*/
+.background-image{
+  height: 700px;
+  width: 1200px;
+  display: block;
+  margin-left: auto; 
+  margin-right: auto;
+}
+main{
+  margin-top: 69px;
+  background-color: black;
+}
+.text-over-background {
+   background-color: black;
+  width: 1200px;
+}
+
+h2, h4{
+  color: white;
+  font-family: Helvetica;
+  margin-bottom: 7px;
+}
+.background-image-container {
+position: relative;
+}
+
+.text-over-background {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%); /* this and top left 50% are a common centering technique*/
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+}
+
+.tea-of-the-month {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin-top: 50px;
+width: 100%;
+
+}
+
+
+/* Yes, that’s correct. When you set position: relative; on a parent element, it does not move the parent by itself. Instead, it creates a reference point for any child elements with position: absolute;.
+
+This means:
+
+The absolutely positioned child will be placed relative to the parent, not the whole page.
+Without position: relative; on the parent, the absolutely positioned child would be placed relative to the nearest ancestor with a position (or the page if none).
+So, use position: relative; on the parent, and position: absolute; on the child to control the child’s position inside the parent.*/
