@@ -78,10 +78,20 @@ main{
   width: 1200px;
 }
 
-h2, h4{
+h2 {
+color: white;
+  font-family: Helvetica;
+  margin-bottom: 7px;
+  opacity:0.9;
+  font-size: 35px;
+}
+
+h4{
   color: white;
   font-family: Helvetica;
   margin-bottom: 7px;
+  opacity:0.9;
+  font-size: 22px;
 }
 .background-image-container {
 position: relative;
@@ -96,7 +106,10 @@ display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
+
 }
+
+/* tea of the month */
 
 .tea-of-the-month {
 display: flex;
@@ -104,11 +117,56 @@ flex-direction: column;
 justify-content: center;
 align-items: center;
 margin-top: 50px;
-width: 100%;
 
 }
 
+.background-image,
+.text-over-background,
+.tea-of-the-month {
+  /* using the blow means the element will expand to fill its parent container, but never grow larger than 1200px. On small screens, it shrinks to fit; on large screens, it stops at 1200px. This is a common responsive design pattern for images and content blocks. It keeps everything flexible and avoids layout issues.*/
+ width: 100%;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
 
+.tea-img {
+  width: 300px;
+  height: 200px;
+  margin: 15px
+}
+
+.tea-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto; 
+}
+
+.top-inner-tea-container {
+display: flex;
+flex-direction: row; 
+}
+
+.bottom-inner-tea-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+
+}
+
+.inner-tea-container-h4 {
+margin: 0;
+text-align: center;
+color: white;
+font-family: Helvetica;
+margin-bottom: 7px;
+opacity: 0.9;
+font-size: 22px;
+
+
+}
 /* Yes, that’s correct. When you set position: relative; on a parent element, it does not move the parent by itself. Instead, it creates a reference point for any child elements with position: absolute;.
 
 This means:
