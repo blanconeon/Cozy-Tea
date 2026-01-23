@@ -50,6 +50,7 @@ h3{
   flex-grow: 1;
   text-decoration: underline;
   font-family: Helvetica;
+  
 }
 nav{
   display: flex;
@@ -175,7 +176,7 @@ font-size: 22px;
   background-position: left top;
   max-width: 1200px;
   width: 100%;
-  height: 570px;
+  height: 575px;
   margin: 100px auto;
   text-align: center;
   display: flex;
@@ -186,12 +187,14 @@ font-size: 22px;
 }
 
 .location-box {
-
+  display: flex;
+  flex-direction: column;
   width: 300px;
-  height:300px;
+  height:285px;
   background-color: black;
   margin: 0;
   padding: 0 0px;
+  justify-content: center;
 }
 
 .left{
@@ -203,15 +206,27 @@ font-size: 22px;
 }
 
 .locations-title{
-  margin-top: 70px;
+  margin-top: 75px;
   margin-bottom: 15px;
+ 
 }
 
 .boxes-row {
 display: flex;
 flex-direction: row;
 }
+ 
+.location-box h3 {
+  opacity:0.9;
+  font-size: 28px;
+  text-decoration: none;
+  margin-top: 20px;
+  margin-bottom: 0px;
+} 
 
+.location-box h4 {
+ padding-bottom: 15px
+}
 
 
 
