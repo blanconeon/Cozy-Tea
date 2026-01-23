@@ -164,9 +164,59 @@ font-family: Helvetica;
 margin-bottom: 7px;
 opacity: 0.9;
 font-size: 22px;
-
-
 }
+
+
+/* Locations section */
+
+.locations-container {
+  background-image: url('https://content.codecademy.com/courses/freelance-1/unit-4/img-locations-background.jpg?_gl=1*gt6pjc*_gcl_au*MTU3ODIzMTM2Ni4xNzY3OTE0OTEy*_ga*MTM2NjIzODA2Ny4xNzQzMDQyODA0*_ga_3LRZM6TM9L*czE3NjkxMTcwMTEkbzExNSRnMSR0MTc2OTExNzA4NSRqNTEkbDAkaDA.');
+  background-size: cover; /*background-size: cover; the browser will scale the image up until it covers the entire container */
+  background-position: left top;
+  max-width: 1200px;
+  width: 100%;
+  height: 570px;
+  margin: 100px auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+ 
+}
+
+.location-box {
+
+  width: 300px;
+  height:300px;
+  background-color: black;
+  margin: 0;
+  padding: 0 0px;
+}
+
+.left{
+ margin-right: 40px;
+}
+
+.right{
+  margin-left: 40px;
+}
+
+.locations-title{
+  margin-top: 70px;
+  margin-bottom: 15px;
+}
+
+.boxes-row {
+display: flex;
+flex-direction: row;
+}
+
+
+
+
+
+
 /* Yes, that’s correct. When you set position: relative; on a parent element, it does not move the parent by itself. Instead, it creates a reference point for any child elements with position: absolute;.
 
 This means:
