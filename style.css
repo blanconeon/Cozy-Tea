@@ -96,6 +96,7 @@ h4{
 }
 .background-image-container {
 position: relative;
+margin-bottom: 75px
 }
 
 .text-over-background {
@@ -107,8 +108,15 @@ display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
-
+height: 100px;
 }
+.our-mission, .handpicked{
+  margin: 0
+}
+.our-mission{
+  padding-bottom: 20px;
+}
+
 
 /* tea of the month */
 
@@ -117,7 +125,7 @@ display: flex;
 flex-direction: column;
 justify-content: center;
 align-items: center;
-margin-top: 50px;
+
 
 }
 
@@ -183,7 +191,9 @@ font-size: 22px;
   flex-direction: column;
   align-items: center;
   justify-content: flex-start;
- 
+  margin-bottom: 0;
+  padding-bottom: 0;
+
 }
 
 .location-box {
@@ -208,7 +218,7 @@ font-size: 22px;
 .locations-title{
   margin-top: 75px;
   margin-bottom: 15px;
- 
+  
 }
 
 .boxes-row {
@@ -225,11 +235,42 @@ flex-direction: row;
 } 
 
 .location-box h4 {
- padding-bottom: 15px
+ padding-bottom: 15px;
+ font-family: Helvetica, Arial, sans-serif;
+ font-weight: normal; /* or bold, depending on the look you want */
+ color: white;
 }
 
+/* Footer*/
+.footer-container {
+  background-color: black;
+  width: 100%;
+  height: 325px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+}
 
+.footer-title{
+  margin-top: 0;
+  
+}
 
+.footer-container h5{
+  color: white;
+  font-size: 20px;
+}
+ .copyright{
+  color: white;
+  align-self: flex-start;
+  margin-left: 20px;
+  margin-top: 50px;
+  font-size: large;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+
+ }
 
 
 /* Yes, that’s correct. When you set position: relative; on a parent element, it does not move the parent by itself. Instead, it creates a reference point for any child elements with position: absolute;.
