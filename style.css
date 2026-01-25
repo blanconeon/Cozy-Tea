@@ -139,8 +139,10 @@ align-items: center;
 }
 
 .tea-img {
-  width: 300px;
-  height: 200px;
+  max-width: 300px;
+  width: 100%;
+  max-height: 200px;
+  height: 100%;
   margin: 15px
 }
 
@@ -199,12 +201,15 @@ font-size: 22px;
 .location-box {
   display: flex;
   flex-direction: column;
-  width: 300px;
-  height:285px;
+  max-width: 300px;
+  width: 100%;
+  max-height:285px;
+  height: 100%;
   background-color: black;
   margin: 0;
   padding: 0 0px;
   justify-content: center;
+  overflow-wrap: break-word;
 }
 
 .left{
@@ -273,7 +278,59 @@ flex-direction: row;
  }
 
 
-/* Yes, that’s correct. When you set position: relative; on a parent element, it does not move the parent by itself. Instead, it creates a reference point for any child elements with position: absolute;.
+
+
+
+/* media query */
+
+ @media (max-width: 600px) {
+  .background-image,
+  .text-over-background,
+  .tea-container,
+  .footer-container {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .locations-container {
+    height: auto;         /* only for small screens */
+    min-height: 0;
+    margin-bottom: px;  /* only for small screens */
+  }
+  .top-inner-tea-container,
+  .bottom-inner-tea-container,
+  .boxes-row {
+    flex-direction: column;
+    align-items: center;
+  }
+  .tea-img {
+    width: 90%;
+    max-width: 300px;
+  }
+
+  .location-box {
+    width: 90%;
+    max-width: 350px;
+    height: auto;
+    margin-bottom: 16px;
+    overflow-wrap: break-word;
+  }
+  .location-box h3,
+  .location-box h4 {
+    font-size: 1.1em;
+    margin: 8px 0;
+  }
+
+  h2, h4 {
+    font-size: smaller;
+  }
+}
+
+
+
+/* 
+
+Yes, that’s correct. When you set position: relative; on a parent element, it does not move the parent by itself. Instead, it creates a reference point for any child elements with position: absolute;.
 
 This means:
 
